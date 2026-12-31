@@ -1,0 +1,4 @@
+runs/
+sim_alu
+sim_gls
+*.vcd
