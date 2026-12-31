@@ -33,6 +33,14 @@ The ALU features registered outputs (`result`, `zero`, `carry`, `overflow`, `neg
 | **Netgen LVS** | 0 errors |
 | **Verification** | 10/10 RTL tests & 10/10 post-layout gate-level tests passed |
 
+## Visual Verification & Layout
+
+### Functional Simulation Waveforms (GTKWave)
+![GTKWave Waveforms](images/waveforms.png)
+
+### Final GDSII Layout (KLayout — IHP SG13G2)
+![KLayout GDSII Layout](images/layout_gds.png)
+
 ## Repository Structure
 
 * `src/alu_4bit.v` — Synthesizable Verilog RTL
@@ -51,3 +59,18 @@ make sim        # Run pre-synthesis RTL simulation
 make build      # Run full LibreLane RTL-to-GDS flow
 make gls        # Run post-layout gate-level simulation
 make reproduce  # Run all of the above in sequence
+## Visual Verification & Layout
+
+### Functional Simulation Waveforms (GTKWave)
+![GTKWave Waveforms](images/waveforms.png)
+
+### Final GDSII Layout (KLayout - IHP SG13G2)
+![KLayout GDSII Layout](images/layout_gds.png)
+
+## Visual Verification & Layout
+
+### Functional Simulation Waveforms (GTKWave)
+![GTKWave Waveforms](images/waveforms.png)
+
+### Final GDSII Layout (KLayout - IHP SG13G2)
+![KLayout GDSII Layout](images/layout_gds.png)
