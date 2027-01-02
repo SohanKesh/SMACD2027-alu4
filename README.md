@@ -72,5 +72,3 @@ make reproduce  # Run all of the above in sequence
 * **Hardware & Code:** Apache-2.0 (`LICENSE`)
 * **Documentation & Signoff Reports:** CC-BY-4.0
 
-### Final GDSII Layout (KLayout - IHP SG13G2)
-![KLayout GDSII Layout](images/layout_gds.png)
