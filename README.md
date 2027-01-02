@@ -59,18 +59,18 @@ make sim        # Run pre-synthesis RTL simulation
 make build      # Run full LibreLane RTL-to-GDS flow
 make gls        # Run post-layout gate-level simulation
 make reproduce  # Run all of the above in sequence
-## Visual Verification & Layout
+```
 
-### Functional Simulation Waveforms (GTKWave)
-![GTKWave Waveforms](images/waveforms.png)
+```bash
+make sim        # Run pre-synthesis RTL simulation
+make build      # Run full LibreLane RTL-to-GDS flow
+make gls        # Run post-layout gate-level simulation
+make reproduce  # Run all of the above in sequence
+```
 
-### Final GDSII Layout (KLayout - IHP SG13G2)
-![KLayout GDSII Layout](images/layout_gds.png)
-
-## Visual Verification & Layout
-
-### Functional Simulation Waveforms (GTKWave)
-![GTKWave Waveforms](images/waveforms.png)
+## License
+* **Hardware & Code:** Apache-2.0 (`LICENSE`)
+* **Documentation & Signoff Reports:** CC-BY-4.0
 
 ### Final GDSII Layout (KLayout - IHP SG13G2)
 ![KLayout GDSII Layout](images/layout_gds.png)
